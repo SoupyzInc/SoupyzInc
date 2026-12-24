@@ -13,7 +13,7 @@
 
 <div align="center">
 <!--START_SECTION:crypto-prices-->
-<pre><code>| BTC: $48599.7 ▲ 4.43% | LTC: $42.08 ▲ 1.54% | As of Thu, 24 Dec 26 13:30:25 +0000 | From the Kraken REST API. |</code></pre>
+<pre><code>| BTC: $48334.9 ▲ 2.54% | LTC: $41.84 ▼ -1.02% | As of Thu, 24 Dec 26 19:51:18 +0000 | From the Kraken REST API. |</code></pre>
 <!--END_SECTION:crypto-prices-->
 </div>
 
